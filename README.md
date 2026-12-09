@@ -4,7 +4,7 @@ A synthetic lead request reproduces a campaign redirect that drops `campaign_id`
 
 ## Run on Windows from a clean checkout
 
-Use Node.js 24 and npm. In PowerShell, from the repository root:
+Use Node.js 24 and npm. Run these commands in PowerShell from the repository root.
 
 ```powershell
 $env:NEXT_TELEMETRY_DISABLED = '1'
@@ -17,7 +17,7 @@ The diagnostic starts and stops its own server on `127.0.0.1:3467`, runs three i
 
 For an interactive run, use `npm run dev` and open [the local lab](http://127.0.0.1:3467). Stop that server with Ctrl+C before running the diagnostic. Use a reference such as `demo-visitor` on the form, or keep the suggested value.
 
-On a Windows network that uses a certificate already trusted by the system, PowerShell can set `$env:NODE_OPTIONS = '--use-system-ca'` before the setup commands so Node uses that trust store.
+If your Windows network relies on the system certificate store, set `$env:NODE_OPTIONS = '--use-system-ca'` in PowerShell before running the setup commands.
 
 ## The flow
 
