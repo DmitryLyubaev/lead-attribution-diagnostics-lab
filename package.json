@@ -1,0 +1,25 @@
+{
+  "name": "lead-attribution-diagnostics-lab",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3467",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3467",
+    "test": "playwright test --quiet",
+    "diagnose": "playwright test"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
